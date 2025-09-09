@@ -13,7 +13,7 @@ const Sidebar = () => {
       <div
         className={`fixed inset-0 bg-gray-900 bg-opacity-50 z-40 lg:hidden transition-opacity duration-300 ${isOpen ? 'opacity-100 block' : 'opacity-0 hidden'}`}
         onClick={toggleSidebar}
-      ></div>
+      ></div> 
 
       {/* Sidebar - Main container */}
       <div
